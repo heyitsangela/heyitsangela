@@ -1,8 +1,10 @@
 # Job Finder | When should a digest go out?
 
+**[Run Job Finder](https://heyitsangela.polishedjam8.chatgpt.site/job-finder/)** · Change Launch Manager to **Open** and run the digest. Then try **Still waiting**. The browser runs the sample workflow’s JavaScript with fictional listings and sends no email.
+
 Collecting listings and sending an email can fail independently. I wanted my job tracker to preserve the work it had already done, flag uncertain listings and respect decisions I had made by hand.
 
-## Try it with six fictional records
+## Run the sample in n8n
 
 Import [job-finder-demo.json](job-finder-demo.json) into a **new** n8n workflow and run it manually. Inspect **Preview digest**. You can also run the JavaScript checks locally with Node.js 24 from this folder.
 

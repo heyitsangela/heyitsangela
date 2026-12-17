@@ -1,5 +1,7 @@
 # Steady | What should a block actually do?
 
+**[Try Steady](https://heyitsangela.polishedjam8.chatgpt.site/steady/)** · As Maya, like Noah and choose **Say hello**. Switch to Noah and open **Messages** to reply. This browser version uses the same rules with fictional profiles. Reload to reset your changes.
+
 After I wrote about a dating app, people described seeing someone again after blocking them. I wanted to turn that frustration into a rule precise enough to test.
 
 **If Maya blocks Daniel, neither should be able to find or message the other.** If a moderator links a replacement profile to Daniel in the demo, the block should still apply.
@@ -23,7 +25,7 @@ I prioritised the controls a person should be able to rely on, then iterated on 
 
 Start with Maya and send Noah a like. Switch to Noah to reply. Try blocking Daniel, then switch to the demo moderator and simulate a linked replacement account. Return to Maya to see which profiles remain available.
 
-The [interface](app/page.tsx), [API](app/api/demo/route.ts), [rules](lib/model.ts) and [tests](tests/model.test.mjs) are included. All members and conversations are fictional. The portraits are AI-generated. Identity links are simulated, and role switching is a demo control. Use this prototype locally with fictional data only.
+The [interface](app/page.tsx), [API](app/api/demo/route.ts), [rules](lib/model.ts) and [tests](tests/model.test.mjs) are included. All members and conversations are fictional. The portraits are AI-generated. Identity links are simulated, and role switching is a demo control. Use fictional data only. The local setup below includes the database and API.
 
 ## Run locally
 
