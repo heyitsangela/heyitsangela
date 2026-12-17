@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-AU">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angela Allan · Selected work</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 5%;max-width:1280px;background:#f9f6ee;color:#242225;font:17px/1.52 system-ui,sans-serif}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover,a:focus-visible,summary:hover{color:#92364b}
+header a+ a{margin-left:22px}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;line-height:1.04}
+h1{font-size:clamp(56px,9vw,118px);margin:56px 0 20px}
+h2{font-size:clamp(31px,3.5vw,46px);margin:14px 0 12px}
+.lead{font-size:clamp(19px,2vw,24px);max-width:660px;margin:0 0 54px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:54px 4%}
+article{border-top:1px solid #a19791;padding-top:14px}
+small,footer{font-size:12px;letter-spacing:.12em;font-weight:650;text-transform:uppercase}
+small{color:#823544}
+p{margin:0 0 18px;max-width:54ch}
+img,.flow{width:100%;aspect-ratio:1.65;object-fit:cover;object-position:top;display:block;background:white;margin:0 0 14px;border:1px solid #d8d3cb}
+.flow{background:#242034;color:#fff;display:grid;align-content:center;gap:10px;padding:6%;font-size:clamp(13px,1.3vw,18px)}
+.flow span{display:flex;justify-content:space-between;border-bottom:1px solid #746c80;padding-bottom:7px}
+.flow b{color:#fcd883}
+summary,article>a:last-child{font-weight:600;cursor:pointer}details p{margin:12px 0}
+footer{margin:62px 0 24px;border-top:1px solid;border-bottom:none}
+@media(max-width:600px){header{font-size:15px;gap:10px}header a+a{margin-left:10px}h1{margin-top:32px}.lead{margin-bottom:34px}section{gap:32px}}
+</style>
+<header id="top"><strong>Angela Allan</strong><nav><a href="https://whyhireangela.com/">Portfolio</a> <a href="https://www.linkedin.com/in/angelaallan/">LinkedIn</a></nav></header>
+<main>
+<h1>Selected work</h1>
+<p class="lead">I’m a Melbourne-based B2B marketer. These are six questions I’ve explored by building something people can try.</p>
+<section aria-label="Six projects">
+<article><small>01 &nbsp; Product messaging</small>
+<h2>Morgan Vibe Code</h2>
+<p>Can a manager understand a learning assistant in one conversation? Try a suggested question in the simulated chat.</p>
+<a href="morgan-vibe-code/index.html"><img src="morgan-vibe-code/preview.jpg" alt="Morgan landing page">Ask Morgan ↗</a></article>
+<article><small>02 &nbsp; Product design</small>
+<h2>Steady</h2>
+<p>What happens when someone you’ve blocked signs up again? I turned feedback from my #Bumblegate discussion into a dating app prototype.</p>
+<a href="steady/preview.jpg"><img src="steady/preview.jpg" alt="View Steady’s full preview with fictional profiles"></a>
+<details><summary>How I tested blocking</summary><p>In the demo, Maya blocks Daniel. A moderator links a replacement profile to Daniel. Neither person can see or message the other through that linked account. All profiles are fictional.</p><a href="steady/README.md">Read the test cases and setup notes</a></details></article>
+<article><small>03 &nbsp; Website conversion</small>
+<h2>Call-to-action audit</h2>
+<p>Which visitors need a trial and which need a conversation? Filter 13 buttons on a fictional shift planner’s website.</p>
+<a href="PLG-CTA-Audit/index.html"><img src="PLG-CTA-Audit/preview.jpg" alt="Audit with proposed changes by page">Filter the audit ↗</a></article>
+<article><small>04 &nbsp; Editorial automation</small>
+<h2>Morning Edition</h2>
+<p>How do I turn ten headlines into writing prompts for <em>Ban Boring B2B</em>? Pick a story to see the source and my take.</p>
+<a href="morning-edition/index.html"><img src="morning-edition/preview.jpg" alt="Morning Edition magazine dated 23 April 2026">Read the issue ↗</a></article>
+<article><small>05 &nbsp; Analytics</small>
+<h2>Content reporting</h2>
+<p>Which articles help a buyer take the next step? See how sales and marketing can use Google Analytics and HubSpot together.</p>
+<a href="content-metrics/index.html"><img src="content-metrics/preview.jpg" alt="Illustrative reporting plan">Explore the framework ↗</a></article>
+<article><small>06 &nbsp; Workflow automation</small>
+<h2>Job Finder</h2>
+<p>Which roles belong in a daily digest? I built an n8n demo that checks a collection is complete and respects my earlier decisions.</p>
+<div class="flow"><span>Fictional listings <b>6</b></span><span>Duplicate removed <b>1</b></span><span>Previously actioned or on hold <b>3</b></span><span>Needs a location check <b>1</b></span><span>Ready to review <b>1</b></span></div>
+<details><summary>Try the workflow</summary><p>Import the <a href="job-finder/job-finder-demo.json" download>n8n demo file</a> into a new workflow, run it manually and inspect “Preview digest”. The demo uses fictional listings and sends no email.</p></details></article>
+</section>
+</main>
+<footer>Angela Allan · Melbourne <a href="#top">Back to top ↑</a></footer>
+</html>

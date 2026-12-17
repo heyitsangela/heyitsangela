@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content reporting framework | Angela Allan</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Helvetica Neue', Arial, sans-serif; background: #f5f4f0; color: #1a1a1a; }
+  .page { max-width: 900px; margin: 0 auto; background: #fff; padding: 52px 56px; }
+
+  .header { border-bottom: 3px solid #1a1a1a; padding-bottom: 20px; margin-bottom: 32px; display: flex; justify-content: space-between; align-items: flex-end; }
+  .header-left h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.2; }
+  .header-left p { font-size: 13px; color: #666; margin-top: 6px; }
+  .header-right { font-size: 11px; color: #999; text-align: right; line-height: 1.6; }
+
+  .problem-bar { background: #1a1a1a; color: #fff; padding: 16px 20px; border-radius: 4px; margin-bottom: 32px; font-size: 14px; line-height: 1.6; }
+  .problem-bar strong { color: #c8f04a; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 28px; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 28px; }
+
+  .section-label { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #999; margin-bottom: 14px; }
+
+  .card { border: 1.5px solid #e8e8e8; border-radius: 6px; padding: 18px; }
+  .card h3 { font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+  .card ul { list-style: none; padding: 0; }
+  .card ul li { font-size: 12.5px; color: #333; padding: 5px 0; border-bottom: 1px solid #f0f0f0; line-height: 1.4; }
+  .card ul li:last-child { border-bottom: none; }
+  .card ul li::before { content: ""; display: inline-block; width: 6px; height: 6px; background: #c8f04a; border-radius: 50%; margin-right: 8px; vertical-align: middle; }
+
+  .card.ga { border-color: #4285f4; }
+  .card.ga h3 { color: #4285f4; }
+  .card.hs { border-color: #ff7a59; }
+  .card.hs h3 { color: #ff7a59; }
+
+  .metric-pill { display: inline-block; background: #f0f0f0; border-radius: 20px; padding: 4px 10px; font-size: 11px; font-weight: 600; margin: 3px 3px 3px 0; }
+
+  .audience-card { border: 1.5px solid #e8e8e8; border-radius: 6px; padding: 14px 16px; }
+  .audience-card .role { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #999; margin-bottom: 6px; }
+  .audience-card .what { font-size: 12.5px; font-weight: 600; margin-bottom: 6px; color: #1a1a1a; }
+  .audience-card .metrics { font-size: 11.5px; color: #555; line-height: 1.5; }
+
+  .process-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 28px; }
+  .process-step { text-align: center; padding: 14px 10px; border: 1.5px solid #e8e8e8; border-radius: 6px; }
+  .process-step .num { font-size: 22px; font-weight: 800; color: #c8f04a; line-height: 1; margin-bottom: 6px; }
+  .process-step .step-label { font-size: 11px; font-weight: 700; margin-bottom: 4px; }
+  .process-step .step-desc { font-size: 10.5px; color: #666; line-height: 1.4; }
+
+  .footer { border-top: 1.5px solid #e8e8e8; padding-top: 16px; margin-top: 8px; display: flex; justify-content: space-between; align-items: center; }
+  .footer p { font-size: 11px; color: #999; }
+  .footer .owner-tag { background: #1a1a1a; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+
+  h2.section-title { font-size: 15px; font-weight: 700; margin-bottom: 14px; }
+
+  .divider { border: none; border-top: 1.5px solid #f0f0f0; margin: 28px 0; }
+.section-label,.audience-card .role,.header-right,.footer p{color:#595959}
+  .process-step .num{color:#49700e}.card.hs h3{color:#a34423}.card.ga h3{color:#2454a4}
+  @media(max-width:720px){.page{padding:28px 20px}.header,.footer{display:block}.header-right{text-align:left;margin-top:12px}.two-col,.three-col{grid-template-columns:1fr;gap:12px}.process-row{grid-template-columns:1fr 1fr}.footer p{margin-bottom:12px}.process-step .step-desc,.audience-card .metrics,.card ul li{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="header-left">
+      <h1>Content Reporting Framework</h1>
+      <p>What we track, why it matters, and who owns what</p>
+    </div>
+    <div class="header-right">
+      Angela Allan<br>
+      B2B marketing · Sample framework
+    </div>
+  </div>
+
+  <div class="problem-bar">
+    <strong>Which articles help a buyer take the next step?</strong> Start with a guide that attracts plenty of readers. Track who clicks through to the product, then check how often the guide appears in conversations that lead to a sale.
+  </div>
+
+  <div class="section-label">The two tools, and what we use each for</div>
+  <div class="two-col" style="margin-bottom: 28px;">
+    <div class="card ga">
+      <h3>Google Analytics · Reach and engagement</h3>
+      <ul>
+        <li>Organic sessions per content piece</li>
+        <li>Average engagement time per page</li>
+        <li>Scroll depth on blog and resource pages</li>
+        <li>CTA click rate on content pages</li>
+        <li>Top landing pages by session volume</li>
+        <li>New vs. returning visitors on content pages</li>
+        <li>Internal link click-through (content to content)</li>
+      </ul>
+    </div>
+    <div class="card hs">
+      <h3>HubSpot · Leads and pipeline influence</h3>
+      <ul>
+        <li>Form submissions per content piece</li>
+        <li>Contacts created from content sources</li>
+        <li>Email open rate per content campaign</li>
+        <li>Click-through rate on nurture emails</li>
+        <li>Content assists before MQL conversion</li>
+        <li>Time from first content touch to MQL</li>
+        <li>Unsubscribe rate per email series</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section-label">What each team sees, and why</div>
+  <div class="three-col">
+    <div class="audience-card">
+      <div class="role">Leadership / CMO</div>
+      <div class="what">Is content moving pipeline?</div>
+      <div class="metrics">Content-influenced MQLs. Pipeline assists. Cost per MQL from content vs. paid. Top converting content pieces.</div>
+    </div>
+    <div class="audience-card">
+      <div class="role">Demand Gen / Paid Media</div>
+      <div class="what">What content should we amplify?</div>
+      <div class="metrics">Top organic pages by engagement time. Highest converting gated assets. Content pieces with strong CTR but low paid support.</div>
+    </div>
+    <div class="audience-card">
+      <div class="role">Sales</div>
+      <div class="what">What has a lead already read?</div>
+      <div class="metrics">Content assists in the contact journey. Which topics drove the most form fills. Nurture email engagement before outreach.</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section-label">Proposed reporting cadence</div>
+  <div class="process-row">
+    <div class="process-step">
+      <div class="num">W</div>
+      <div class="step-label">Weekly</div>
+      <div class="step-desc">Review engagement on new pages and inspect unusual drops in clicks.</div>
+    </div>
+    <div class="process-step">
+      <div class="num">M</div>
+      <div class="step-label">Monthly</div>
+      <div class="step-desc">Review form submissions, email clicks and new contacts with the marketing team.</div>
+    </div>
+    <div class="process-step">
+      <div class="num">Q</div>
+      <div class="step-label">Quarterly</div>
+      <div class="step-desc">Compare engagement and pipeline data with sales. Decide which pages need a rewrite.</div>
+    </div>
+    <div class="process-step">
+      <div class="num">!</div>
+      <div class="step-label">Ad hoc</div>
+      <div class="step-desc">Compare a launch with its targets 30 days after it goes live.</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section-label">Which team reports each supporting metric?</div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px;">
+    <span class="metric-pill">Paid media CTR (Demand Gen)</span>
+    <span class="metric-pill">Paid media CPL (Demand Gen)</span>
+    <span class="metric-pill">SQL conversion rate (Sales)</span>
+    <span class="metric-pill">Deal velocity (Sales)</span>
+    <span class="metric-pill">Product adoption metrics (Product)</span>
+    <span class="metric-pill">Total pipeline value (Sales/Finance)</span>
+    <span class="metric-pill">Paid social impressions (Brand)</span>
+    <span class="metric-pill">Event leads (Events team)</span>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section-label">What we need to make this work</div>
+  <div class="two-col" style="margin-bottom: 0;">
+    <div class="card">
+      <h3>Technical setup</h3>
+      <ul>
+        <li>Agree how the analytics and CRM records will be matched</li>
+        <li>UTM tagging consistent across all content CTAs</li>
+        <li>Content source tracking in HubSpot (blog, email, resource)</li>
+        <li>Goals and events set up in GA4 for key content CTAs</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Team alignment</h3>
+      <ul>
+        <li>Agreement on what "content-sourced" means vs. "content-assisted"</li>
+        <li>Shared dashboard accessible to demand gen and sales</li>
+        <li>Choose a monthly review date and agree who will act on the findings</li>
+        <li>Name a reporting owner and a backup for the monthly review</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>Angela Allan · Illustrative reporting framework</p>
+    <span class="owner-tag">Content operations</span>
+  </div>
+
+</div>
+</body>
+</html>
