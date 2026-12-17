@@ -1,6 +1,6 @@
 # Should every page ask for a demo?
 
-**[Filter the audit](https://heyitsangela.polishedjam8.chatgpt.site/PLG-CTA-Audit/)** · Search for **payroll** and choose **Add trial as an option**.
+**[Filter the audit](https://whyhireangela.com/portfolio/PLG-CTA-Audit/)** · Search for **payroll** and choose **Add trial as an option**.
 
 A studio manager trying to cover Friday’s shift might want to try the planner straight away. A buyer rolling it out to 50 sites probably needs to speak to someone first.
 

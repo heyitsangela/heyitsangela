@@ -1,6 +1,6 @@
 # Job Finder | When should a digest go out?
 
-**[Run Job Finder](https://heyitsangela.polishedjam8.chatgpt.site/job-finder/)** · Change Launch Manager to **Open** and run the digest. Then try **Still waiting**. The browser runs the sample workflow’s JavaScript with fictional listings and sends no email.
+**[Run Job Finder](https://whyhireangela.com/portfolio/job-finder/)** · Change Launch Manager to **Open** and run the digest. Then try **Still waiting**. The browser runs the sample workflow’s JavaScript with fictional listings and sends no email.
 
 Collecting listings and sending an email can fail independently. I wanted my job tracker to preserve the work it had already done, flag uncertain listings and respect decisions I had made by hand.
 

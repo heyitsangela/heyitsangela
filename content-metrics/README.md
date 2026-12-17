@@ -1,6 +1,6 @@
 # Which articles help a buyer take the next step?
 
-**[Try the calculator](https://heyitsangela.polishedjam8.chatgpt.site/content-metrics/)** · Change the sample clicks or enquiries and see where readers drop off. The online version adds a calculator to the framework.
+**[Try the calculator](https://whyhireangela.com/portfolio/content-metrics/)** · Change the sample clicks or enquiries and see where readers drop off. The online version adds a calculator to the framework.
 
 A guide gets plenty of traffic. Should we spend money promoting it? I built a one-page reporting framework so the team can follow a reader’s path from a page visit to a sales conversation.
 

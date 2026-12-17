@@ -1,6 +1,6 @@
 # Steady | What should a block actually do?
 
-**[Try Steady](https://heyitsangela.polishedjam8.chatgpt.site/steady/)** · As Maya, like Noah and choose **Say hello**. Switch to Noah and open **Messages** to reply. This browser version uses the same rules with fictional profiles. Reload to reset your changes.
+**[Try Steady](https://whyhireangela.com/portfolio/steady/)** · As Maya, like Noah and choose **Say hello**. Switch to Noah and open **Messages** to reply. This browser version uses the same rules with fictional profiles. Reload to reset your changes.
 
 After I wrote about a dating app, people described seeing someone again after blocking them. I wanted to turn that frustration into a rule precise enough to test.
 

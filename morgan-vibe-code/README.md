@@ -1,6 +1,6 @@
 # Morgan Vibe Code
 
-**[Ask Morgan](https://heyitsangela.polishedjam8.chatgpt.site/morgan-vibe-code/)** · Select **Ask Morgan** and try one of the suggested questions. Replies are scripted.
+**[Ask Morgan](https://whyhireangela.com/portfolio/morgan-vibe-code/)** · Select **Ask Morgan** and try one of the suggested questions. Replies are scripted.
 
 How do you show a manager what a learning assistant can do before they connect it to their team’s chat?
 

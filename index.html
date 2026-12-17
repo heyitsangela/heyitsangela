@@ -1,49 +1,38 @@
-<!doctype html>
-<html lang="en-AU">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Try six of Angela Allan’s projects, from a dating app prototype to a job digest and a call-to-action audit.">
-<title>What have I built? · Why hire Angela?</title>
+<!doctype html><html lang="en-AU"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive portfolio | Angela Allan</title>
+<meta name="description" content="Try six projects by Angela Allan in B2B marketing, product design and automation. No download or sign-in needed.">
+<link rel="canonical" href="https://whyhireangela.com/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Angela Allan | Interactive portfolio">
+<meta property="og:url" content="https://whyhireangela.com/portfolio/">
+<meta property="og:description" content="Try six working examples of my marketing, product and automation work. No download or sign-in needed.">
+<meta property="og:image" content="https://whyhireangela.com/portfolio/preview.jpg">
+<meta property="og:image:alt" content="Angela Allan’s interactive portfolio featuring Morgan and Steady">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="https://whyhireangela.com/assets/favicon.svg">
 <style>
-:root{--paper:#f7f1e8;--ink:#272722;--pink:#f7a8ba;--lime:#d9f278;--lilac:#d5c9ef;--line:#ccc7bc;--serif:Georgia,'Times New Roman',serif}
+:root{--paper:#f7f1e8;--ink:#272722;--pink:#f7a8ba;--lime:#d9f278;--lilac:#d5c9ef;--line:#ccc7bc}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:3px solid #995060;outline-offset:5px}
 ::selection{background:var(--pink);color:var(--ink)}
-main,footer{width:min(1320px,calc(100% - 112px));margin:auto}
-header,nav,footer,.buttons,.strip{display:flex;justify-content:space-between;align-items:center;gap:28px}
-header{height:100px;padding:0 56px;border-bottom:1px solid var(--line)}
-.wordmark{font-size:27px;letter-spacing:-1.4px;font-weight:800;line-height:1.2}
-.wordmark span{color:#c45375}
-nav,footer,.buttons{font-size:.875rem}
-nav a:hover,footer a:hover,.buttons a:hover{text-decoration:underline;text-underline-offset:4px}
-.talk,.dark,article strong{border:1px solid var(--ink);padding:10px 21px;border-radius:50px;display:inline-block}
-.eyebrow,small,.strip{font-size:.78rem;line-height:1.5;letter-spacing:1.55px;font-weight:700;text-transform:uppercase}
-.eyebrow{margin:34px 0 0}
-.eyebrow:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#85a634;margin-right:12px;box-shadow:0 0 0 4px #85a63416;vertical-align:2px}
-.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:52px 0 58px}
-.hand{color:#995060;font:italic 1.5rem var(--serif);transform:rotate(-5deg);transform-origin:left;margin:16px 0 21px 5px}
-h1,h2,p,figure{margin:0}
-h1{font-size:clamp(2.5rem,4.7vw,4.6rem);line-height:1.1;letter-spacing:-.058em}
-h1 em{font-family:var(--serif);font-weight:400;display:inline-block;position:relative}
-h1 em:before{position:absolute;content:"";background:var(--pink);inset:auto -3px 6% 0;height:.16em;transform:rotate(-2deg);z-index:-1}
-.intro{font-size:1.125rem;line-height:1.65;max-width:510px;margin:28px 0}
-.buttons{justify-content:start;font-weight:bold}
-.dark{background:var(--ink);color:var(--paper);padding:14px 24px}
-.art{position:relative;width:72%;max-width:320px;justify-self:center;display:block}
-.art:before{content:"";position:absolute;inset:-2% -12% 0 4%;border:1px solid var(--line);border-radius:50%}
-figure{position:relative;transform:rotate(6deg);background:#fffdf7;padding:12px 12px 15px;box-shadow:0 10px 28px #27272214;text-align:center}
-figure img{width:100%;aspect-ratio:1.2;object-fit:cover;object-position:50% 36%;display:block;background:#eed5d6}
-figcaption{margin-top:12px;font:italic 1.55rem var(--serif);letter-spacing:-1px}
-figcaption b{font:bold .94rem Arial;letter-spacing:-.45px}
-.tag{position:absolute;top:-4%;left:8%;transform:rotate(-10deg);background:var(--lime);padding:8px 16px;font:normal .78rem Arial;letter-spacing:1.5px}
-.sticker{position:absolute;right:-20%;top:-10%;background:var(--pink);border-radius:50%;border:1px solid;box-shadow:4px 4px 0 var(--ink);width:42%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;text-align:center;font:bold 1.2rem/1.05 Arial;transform:rotate(15deg)}
-.sticker i{font:italic 1.4rem/1.05 var(--serif)}
-.star{position:absolute;color:#9ba654;bottom:-13%;left:-12%;font-size:5rem;line-height:1;transform:rotate(22deg)}
-.strip{border-block:1px solid var(--line);padding:18px 0;margin-bottom:28px}
-.strip a{letter-spacing:0;text-transform:none;font-size:.9rem;font-weight:400;text-decoration:underline;text-underline-offset:4px}
+header,main,footer{width:min(1230px,calc(100% - 112px));margin:auto}
+header,nav,footer,.intro{display:flex;justify-content:space-between;align-items:center;gap:26px}
+header{height:82px;border-bottom:1px solid var(--line)}
+.name{font-weight:800;letter-spacing:-.055em;font-size:1.55rem}
+.name span{color:#c45375}
+nav,footer{font-size:.9rem}
+nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.talk,article strong{border:1px solid var(--ink);padding:10px 21px;border-radius:50px;display:inline-block}
+.intro{padding:40px 0 32px;align-items:end}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2.75rem,5vw,4.6rem);letter-spacing:-.058em;line-height:1.1}
+h1 em{font-family:Georgia,'Times New Roman',serif;font-weight:400;display:inline-block;position:relative}
+h1 em:before{position:absolute;content:"";background:var(--pink);inset:auto -3px 7% 0;height:.16em;transform:rotate(-2deg);z-index:-1}
+.intro p{font-size:1.1rem;max-width:30ch;line-height:1.5;padding-bottom:4px}
+small{font-size:.8rem;letter-spacing:1.5px;font-weight:bold;text-transform:uppercase}
 #projects{display:grid;grid-template-columns:1fr 1fr;gap:48px 24px;scroll-margin-top:20px}
 article{min-width:0}
 article>a{display:flex;flex-direction:column;height:100%}
@@ -63,26 +52,21 @@ article>a:hover strong{background:var(--ink);color:var(--paper)}
 .flow span{display:flex;justify-content:space-between;border-bottom:1px solid #ffffff44;padding:1.5% 0}
 .flow b{color:var(--lime)}
 footer{margin:60px auto 0;padding:35px 0;border-top:1px solid var(--line)}
-@media(max-width:980px){header{padding:0 32px}main,footer{width:calc(100% - 64px)}nav{gap:18px}.extra{display:none}.sticker{font-size:1rem}.sticker i{font-size:1.1rem}.intro{max-width:92%}}
-@media(max-width:720px){header{padding:20px;flex-direction:column;gap:18px;align-items:start;height:auto}nav{width:100%;font-size:.875rem}.wordmark{font-size:1.45rem}.talk{padding:7px 14px}main,footer{width:calc(100% - 40px)}.hero{display:block;padding:26px 0 35px}.eyebrow{font-size:.75rem;letter-spacing:1px;margin-top:23px}.hand{font-size:1.32rem;margin-top:10px}h1{font-size:clamp(2.15rem,9.3vw,3.5rem)}.intro{font-size:1rem;max-width:100%;margin:22px 0}.art{display:none}.buttons{gap:20px}.dark{padding:12px 19px}.strip{letter-spacing:1px;gap:8px;padding:14px 0;margin-bottom:20px}#projects{grid-template-columns:1fr;gap:36px}.info{padding-top:16px}.info p{font-size:1rem}.thumb{aspect-ratio:1.62}.flow{font-size:clamp(.81rem,3.6vw,1.1rem)}footer{flex-wrap:wrap}}
-</style>
-<header><a class="wordmark" href="https://whyhireangela.com/">why hire angela<span>?</span></a><nav><a class="extra" href="https://whyhireangela.com/#fit">What you hire me for</a><a class="extra" href="https://whyhireangela.com/#results">The results</a><a href="https://whyhireangela.com/#consulting">Consulting</a><a class="extra" href="https://whyhireangela.com/#about">About me</a><a class="talk" href="https://whyhireangela.com/#contact">Let’s talk</a></nav></header>
-<main>
-<p class="eyebrow">Angela Allan · Melbourne · Remote / APAC</p>
-<div class="hero"><div>
-<p class="hand">Go on. Click things.</p>
-<h1>What have I built?<br><em>Try it for yourself.</em></h1>
-<p class="intro">A dating app inspired by a LinkedIn post. A job finder that remembers which roles I’ve ruled out. And four more projects you can try right here, without a login or a download.</p>
-<div class="buttons"><a class="dark" href="#projects">See all six projects</a><a href="https://heyitsangela.polishedjam8.chatgpt.site/steady/">Try Steady</a></div>
-</div>
-<a class="art" href="https://whyhireangela.com/#about" aria-label="About Angela Allan"><figure><img src="https://whyhireangela.com/assets/angela-allan.png" alt="Angela Allan smiling"><span class="tag">HELLO, I’M ANGELA</span><figcaption>the strategy <b>+ the execution.</b></figcaption></figure><span class="sticker">Ban<br>boring.<i>Build<br>better.</i></span><span class="star" aria-hidden="true">✦</span></a></div>
-<div class="strip"><span>Pick a project</span><a href="https://github.com/heyitsangela">View the code on GitHub</a></div>
+
+@media(max-width:960px){header,main,footer{width:calc(100% - 64px)}.intro{flex-direction:column;align-items:start;gap:18px;padding:38px 0 28px}.intro p{max-width:none}}
+@media(max-width:720px){header,main,footer{width:calc(100% - 40px)}header{height:72px;gap:8px}.name{font-size:1.25rem}nav{gap:14px;font-size:.875rem}.talk{padding:7px 13px}h1{font-size:clamp(2.25rem,9.3vw,3rem)}.intro p{font-size:1rem}.intro{padding:28px 0 22px;gap:14px}#projects{grid-template-columns:1fr;gap:35px}.info{padding-top:16px}.info p{font-size:1rem}.thumb{aspect-ratio:1.62}.flow{font-size:clamp(.81rem,3.6vw,1.1rem)}footer{flex-wrap:wrap;gap:18px;margin:36px auto 0}}
+@media(max-width:380px){nav{gap:10px}.talk{padding:7px 10px}.name{font-size:1.125rem}}
+@media(prefers-reduced-motion:reduce){article>a:hover .thumb>*{transform:none}.thumb img,.flow{transition:none}}
+</style></head>
+<body><header><a class="name" href="https://whyhireangela.com/" aria-label="Angela Allan home">Angela Allan<span>.</span></a><nav aria-label="Main"><a href="https://whyhireangela.com/">Why hire Angela?</a><a class="talk" href="https://whyhireangela.com/#contact">Let’s talk</a></nav></header>
+<main><div class="intro"><h1>Interactive <em>portfolio.</em></h1><p>Go on. Click things. All six projects run in your browser without a login or download.</p></div>
 <section id="projects" aria-label="Six projects">
-<article><a href="https://heyitsangela.polishedjam8.chatgpt.site/morgan-vibe-code/"><div class="thumb"><img src="morgan-vibe-code/preview.jpg" alt="Morgan landing page"></div><div class="info"><small>Product messaging</small><h2>Morgan Vibe Code</h2><p>Can a manager understand a learning assistant in one conversation? Try a suggested question in the simulated chat.</p><strong>Ask Morgan</strong></div></a></article>
-<article><a href="https://heyitsangela.polishedjam8.chatgpt.site/steady/"><div class="thumb"><img src="steady/preview.jpg" alt="Steady with fictional profiles"></div><div class="info"><small>Product design</small><h2>Steady</h2><p>Try a dating app built around feedback from my #Bumblegate discussion. Like Noah as Maya, then switch to Noah to reply.</p><strong>Explore Steady</strong></div></a></article>
-<article><a href="https://heyitsangela.polishedjam8.chatgpt.site/PLG-CTA-Audit/"><div class="thumb"><img src="PLG-CTA-Audit/preview.jpg" alt="Audit with proposed changes by page"></div><div class="info"><small>Website conversion</small><h2>Call-to-action audit</h2><p>Which visitors need a trial and which need a conversation? Filter 13 buttons on a fictional shift planner’s website.</p><strong>Filter the audit</strong></div></a></article>
-<article><a href="https://heyitsangela.polishedjam8.chatgpt.site/morning-edition/"><div class="thumb"><img src="morning-edition/preview.jpg" alt="Morning Edition magazine dated 23 April 2026"></div><div class="info"><small>Editorial automation</small><h2>Morning Edition</h2><p>How do I turn ten headlines into writing prompts for <em>Ban Boring B2B</em>? Pick a story to see the source and my take.</p><strong>Read the issue</strong></div></a></article>
-<article><a href="https://heyitsangela.polishedjam8.chatgpt.site/content-metrics/"><div class="thumb"><img src="content-metrics/preview.jpg" alt="Illustrative reporting plan"></div><div class="info"><small>Analytics</small><h2>Content reporting</h2><p>Change the sample traffic, clicks and enquiries to see where readers drop off and what I’d investigate next.</p><strong>Try the calculator</strong></div></a></article>
-<article><a href="https://heyitsangela.polishedjam8.chatgpt.site/job-finder/"><div class="thumb"><div class="flow"><span>Fictional listings <b>6</b></span><span>Duplicate removed <b>1</b></span><span>Declined, applied or on hold <b>3</b></span><span>Needs a location check <b>1</b></span><span>Ready to review <b>1</b></span></div>
+<article><a href="https://whyhireangela.com/portfolio/morgan-vibe-code/"><div class="thumb"><img src="morgan-vibe-code/preview.jpg" alt="Morgan landing page"></div><div class="info"><small>Product messaging</small><h2>Morgan Vibe Code</h2><p>Can a manager understand a learning assistant in one conversation? Try a suggested question in the simulated chat.</p><strong>Ask Morgan</strong></div></a></article>
+<article><a href="https://whyhireangela.com/portfolio/steady/"><div class="thumb"><img src="steady/preview.jpg" alt="Steady with fictional profiles"></div><div class="info"><small>Product design</small><h2>Steady</h2><p>Try a dating app built around feedback from my #Bumblegate discussion. As Maya, like Noah and send a message. Switch to Noah to reply.</p><strong>Explore Steady</strong></div></a></article>
+<article><a href="https://whyhireangela.com/portfolio/PLG-CTA-Audit/"><div class="thumb"><img src="PLG-CTA-Audit/preview.jpg" alt="Audit with proposed changes by page"></div><div class="info"><small>Website conversion</small><h2>Call-to-action audit</h2><p>Which visitors need a trial and which need a conversation? Filter 13 buttons on a fictional shift planner’s website.</p><strong>Filter the audit</strong></div></a></article>
+<article><a href="https://whyhireangela.com/portfolio/morning-edition/"><div class="thumb"><img src="morning-edition/preview.jpg" alt="Morning Edition magazine dated 23 April 2026"></div><div class="info"><small>Editorial automation</small><h2>Morning Edition</h2><p>How do I turn ten headlines into writing prompts for <em>Ban Boring B2B</em>? Pick a story to see the source and my take.</p><strong>Read the issue</strong></div></a></article>
+<article><a href="https://whyhireangela.com/portfolio/content-metrics/"><div class="thumb"><img src="content-metrics/preview.jpg" alt="Illustrative reporting plan"></div><div class="info"><small>Analytics</small><h2>Content reporting</h2><p>Change the sample traffic, clicks and enquiries to see where readers drop off and what I’d investigate next.</p><strong>Try the calculator</strong></div></a></article>
+<article><a href="https://whyhireangela.com/portfolio/job-finder/"><div class="thumb"><div class="flow"><span>Fictional listings <b>6</b></span><span>Duplicate removed <b>1</b></span><span>Declined, applied or on hold <b>3</b></span><span>Needs a location check <b>1</b></span><span>Ready to review <b>1</b></span></div>
 </div><div class="info"><small>Workflow automation</small><h2>Job Finder</h2><p>Change which roles are open or on hold. Run the rules from my n8n workflow and see which listings reach the digest.</p><strong>Run Job Finder</strong></div></a></article>
-</section></main><footer><a class="wordmark" href="https://whyhireangela.com/">why hire angela<span>?</span></a><a href="https://www.linkedin.com/in/angelaallan/">Connect on LinkedIn</a><a class="talk" href="https://whyhireangela.com/#contact">Let’s talk</a></footer></html>
+</section></main>
+<footer><a href="https://whyhireangela.com/">Back to Why Hire Angela</a><a href="https://github.com/heyitsangela">View the code on GitHub</a><a class="talk" href="https://whyhireangela.com/#contact">Let’s talk</a></footer></body></html>
