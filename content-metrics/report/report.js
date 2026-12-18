@@ -85,9 +85,11 @@ function monthCopy(m,source) {
 function updateOutput(m,source,copy) {
   const shown = view!=='dashboard';
   byId('reportView').hidden=shown;
-  byId('output').hidden=!shown;
+  byId('output').hidden=!shown||view==='qa';
+  byId('qa').hidden=view!=='qa';
   document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
   if(!shown) return;
+  if(view==='qa'){showQA(m,source);return}
   const period=months[m]+' 2026';
   const check = (part,whole) => records[m].every(r=>r[part]<=r[whole]);
   const lines = [
@@ -151,6 +153,5 @@ byId('views').addEventListener('click',event=>{
   view=event.target.dataset.view;
   render();
 });
-byId('channel').addEventListener('change',render);
-byId('month').addEventListener('change',render);
+for(const id of ['channel','month']) byId(id).addEventListener('change',()=>{byId('fix').checked=false;render()});
 render();

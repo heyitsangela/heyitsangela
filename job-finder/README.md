@@ -4,6 +4,10 @@
 
 Collecting listings and sending an email can fail independently. I wanted my job tracker to preserve the work it had already done, flag uncertain listings and respect decisions I had made by hand.
 
+## What I built (aka my robot army)
+
+My system checks eight job sources four times a day and sends one morning shortlist. Claude helps me tailor my résumé for each application. The [browser demo](https://whyhireangela.com/portfolio/job-finder/#demo) focuses on duplicates, manual review and the decision to send. It uses [sample workflow code](workflow.js) and fictional roles. It skips live searches, AI scoring, résumé changes and delivery.
+
 ## Run the sample in n8n
 
 Import [job-finder-demo.json](job-finder-demo.json) into a **new** n8n workflow and run it manually. Inspect **Preview digest**. You can also run the JavaScript checks locally with Node.js 24 from this folder.

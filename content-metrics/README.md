@@ -22,6 +22,12 @@ In the demo, select **GA4**, **HubSpot** or **Combined**. Switch between the das
 
 The public version uses local JavaScript and invented data to illustrate those outputs. It has no scheduler, private prompts, connected accounts or message delivery.
 
+## Can these numbers go to leadership?
+
+Choose **Content Metrics QA** in the report. Select **June 2026**, **Combined**, **HubSpot contacts** and **Same total, different rules**. Both systems say 113. One counts newly created contacts and the other counts everyone with activity. Try the fix and see what changes.
+
+The [QA checks](report/qa.js) compare dates, counting rules and totals. You can also try a missing export or a mismatch. The exercise leaves the dashboard and message drafts unchanged.
+
 ## What I measure
 
 - **Google Analytics 4** tracks landing-page sessions and the share of sessions with a click on the main call to action.
