@@ -57,9 +57,16 @@
 .section-label,.audience-card .role,.header-right,.footer p{color:#595959}
   .process-step .num{color:#49700e}.card.hs h3{color:#a34423}.card.ga h3{color:#2454a4}
   @media(max-width:720px){.page{padding:28px 20px}.header,.footer{display:block}.header-right{text-align:left;margin-top:12px}.two-col,.three-col{grid-template-columns:1fr;gap:12px}.process-row{grid-template-columns:1fr 1fr}.footer p{margin-bottom:12px}.process-step .step-desc,.audience-card .metrics,.card ul li{font-size:14px}}
+#try{border:1px solid #b3b3b3;border-radius:12px;padding:22px;margin:22px 0 36px;background:#f7f1e8;font-size:1rem;line-height:1.5}
+#try h2{font-size:1.4rem;letter-spacing:-.02em}#try label{display:block;font-weight:600}
+#try input{display:block;width:100%;padding:9px;background:white;border:1px solid #717171;border-radius:5px;font:inherit;margin:6px 0}
+#try button{padding:8px 14px;background:#272722;color:white;border:0;border-radius:26px;font:inherit;cursor:pointer}
+#try .fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}
+#rates{display:block;font-weight:700;color:#2b521d}#advice{margin:6px 0 14px}
+@media(max-width:520px){#try .fields{grid-template-columns:1fr;gap:5px}}
 </style>
 </head>
-<body>
+<body><div class="no-print" style="background:#f7f1e8;color:#272722;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ccc7bc;font-family:Arial,Helvetica,sans-serif;line-height:1.2"><a href="https://whyhireangela.com/" style="text-decoration:none;color:#272722;font-size:clamp(18px,5vw,24px);font-weight:800;letter-spacing:-1.2px">why hire angela<span style="color:#c45375">?</span></a><a href="../index.html" style="font-size:14px;font-weight:600;color:#272722;text-decoration:underline;text-underline-offset:4px">All projects</a></div>
 <div class="page">
 
   <div class="header">
@@ -73,10 +80,33 @@
     </div>
   </div>
 
+  <p style="margin-bottom:22px"><a style="color:#16382f;font-weight:700;text-underline-offset:4px" href="report/index.html">Explore the interactive monthly report</a></p>
   <div class="problem-bar">
     <strong>Which articles help a buyer take the next step?</strong> Start with a guide that attracts plenty of readers. Track who clicks through to the product, then check how often the guide appears in conversations that lead to a sale.
   </div>
 
+<form id="try">
+<h2>Where do readers drop off?</h2>
+<p>Try a fictional guide. Change the number of readers who click through to the product and then enquire.</p>
+<div class="fields">
+<label>Readers<input name="readers" type="number" min="1" step="1" required value="2000"></label>
+<label>Product clicks<input name="clicks" type="number" min="0" step="1" required value="120"></label>
+<label>Enquiries<input name="leads" type="number" min="0" step="1" required value="12"></label>
+</div>
+<div aria-live="polite"><output id="rates"></output><p id="advice"></p></div>
+<button type="reset">Reset example</button>
+</form>
+<script>
+const form=document.querySelector('#try'),rates=document.querySelector('#rates'),advice=document.querySelector('#advice');
+function update(){
+ const [n,c,e]=Array.from(form.querySelectorAll('input'),i=>i.valueAsNumber);
+ if(!form.checkValidity()||c>n||e>c){rates.textContent='Check the numbers'; advice.textContent='Use whole numbers with at least one reader. Count each reader once per step. Clicks cannot exceed readers and enquiries cannot exceed clicks.';return}
+ const pct=(a,b)=>b?(100*a/b).toLocaleString('en-AU',{maximumFractionDigits:2})+'%':'N/A';
+ rates.textContent='Click rate '+pct(c,n)+' · Enquiries per click '+pct(e,c)+' · Overall conversion '+pct(e,n);
+ advice.textContent=!c?'Check that the product link works and the click event fires before testing a different invitation.':!e?'Try submitting the enquiry form on a phone and check that the contact reaches the CRM.':c/n<e/c?'A smaller share of readers take the first step. I’d test a product example beside the link and compare enquiries per reader.':c/n>e/c?'A smaller share take the second step. I’d check whether the product page delivers what the guide promised and test a shorter form.':'The rates match. Compare the two steps across devices before choosing a test.';
+}
+form.oninput=update;form.onreset=()=>setTimeout(update,0);form.onsubmit=e=>e.preventDefault();update();
+</script>
   <div class="section-label">The two tools, and what we use each for</div>
   <div class="two-col" style="margin-bottom: 28px;">
     <div class="card ga">

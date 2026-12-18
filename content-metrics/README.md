@@ -1,19 +1,29 @@
 # Which articles help a buyer take the next step?
 
-**[Try the calculator](https://whyhireangela.com/portfolio/content-metrics/)** · Change the sample clicks or enquiries and see where readers drop off. The online version adds a calculator to the framework.
+**[Explore the monthly report](https://whyhireangela.com/portfolio/content-metrics/report/)** · [Open the framework and calculator](https://whyhireangela.com/portfolio/content-metrics/)
 
-A guide gets plenty of traffic. Should we spend money promoting it? I built a one-page reporting framework so the team can follow a reader’s path from a page visit to a sales conversation.
+I built a reporting framework to bring content into the growth conversation. I wanted the team to see which pages attracted readers, which led to enquiries and where the evidence ran out.
 
-![Sample reporting plan covering Google Analytics, HubSpot, team questions, review frequency and ownership](preview.jpg)
+This interactive adaptation uses a fictional scheduling product. All figures, pages and recommendations are illustrative. It runs in your browser with no account connections.
 
-## How I’d use it
+![Monthly report showing four metrics, a page ranking and three next steps](report/preview.jpg)
 
-1. In Google Analytics, check how often readers click through to the product.
-2. In HubSpot, check which contacts first arrived through the guide and which read it later.
-3. Ask sales what those readers wanted to know. A common question can point to a missing explanation or a better next step.
+## Try a decision
 
-A page visit before a sale is a clue. Establishing whether the page influenced the sale takes more evidence.
+Select **June 2026** and compare **Sessions** with **New contacts**. The planner guide draws more than twice the traffic of the holiday cover template. The template brings in more new contacts. Which would you promote before the next long weekend?
 
-For a local copy, open `index.html` for the full framework. This example uses generic team roles and contains no company performance figures.
+Switch to **May 2026** to see how the recommendation changes. Each month has three suggested actions and a tracking gap to investigate.
+
+## What I measure
+
+- **Google Analytics 4** tracks landing-page sessions and the share of sessions with a click on the main call to action.
+- **HubSpot** separates form submissions from new contacts so a repeat enquiry doesn’t inflate contact growth.
+- **Revenue attribution** stays unknown until contacts can be reliably linked to deals.
+
+## Run locally
+
+Open [report/index.html](report/index.html) in a browser. [report.js](report/report.js) contains the sample records, calculations and month-specific commentary. March is the baseline for April. Rankings and totals update with your selections.
+
+Open [index.html](index.html) to see the reporting framework and experiment with the calculator.
 
 [All projects](../README.md)

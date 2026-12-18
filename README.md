@@ -18,7 +18,7 @@ I’m a B2B marketer who generally likes to get crazy with the Cheez Whiz (iykyk
 | --- | --- | --- |
 | [Call-to-action audit](https://github.com/heyitsangela/heyitsangela/tree/main/PLG-CTA-Audit) | Which of 13 buttons would I change, and where would I keep a sales conversation? | [Filter the audit](https://whyhireangela.com/portfolio/PLG-CTA-Audit/) |
 | [Morning Edition](https://github.com/heyitsangela/heyitsangela/tree/main/morning-edition) | How I turn ten headlines into questions worth writing about for *Ban Boring B2B*. | [Read the issue](https://whyhireangela.com/portfolio/morning-edition/) |
-| [Content reporting](https://github.com/heyitsangela/heyitsangela/tree/main/content-metrics) | How I use Google Analytics and HubSpot to answer different questions for sales and marketing. | [Try the calculator](https://whyhireangela.com/portfolio/content-metrics/) |
+| [Content reporting](https://github.com/heyitsangela/heyitsangela/tree/main/content-metrics) | Compare page visits, clicks and new contacts to decide what to promote next. | [Explore the report](https://whyhireangela.com/portfolio/content-metrics/report/) |
 | [Job Finder](https://github.com/heyitsangela/heyitsangela/tree/main/job-finder) | How an n8n workflow decides which job listings to show, which to hold for review and when to stop a digest. | [Run Job Finder](https://whyhireangela.com/portfolio/job-finder/) |
 
 I used AI to help with research and coding. I chose the problems, wrote the product rules, shaped the copy and tested how the prototypes behave. The audit, reporting framework and newsletter use adapted examples to keep company details private.
