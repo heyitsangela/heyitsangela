@@ -8,7 +8,7 @@
 <meta property="og:url" content="https://whyhireangela.com/portfolio/">
 <meta property="og:description" content="Try working examples of my marketing, product and automation work. No download or sign-in needed.">
 <meta property="og:image" content="https://whyhireangela.com/portfolio/preview.jpg">
-<meta property="og:image:alt" content="Angela Allan’s interactive portfolio featuring Morgan and Steady">
+<meta property="og:image:alt" content="Angela Allan’s interactive portfolio featuring the interactive content report and Morgan Vibe Code">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="https://whyhireangela.com/assets/favicon.svg">
 <style>
@@ -26,30 +26,25 @@ header{height:82px;border-bottom:1px solid var(--line)}
 nav,footer{font-size:.9rem}
 nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
 .talk,article strong{border:1px solid var(--ink);padding:10px 21px;border-radius:50px;display:inline-block}
-.intro{padding:40px 0 32px;align-items:end}
+.intro{padding:37px 0 30px;align-items:center;gap:4%}
 h1,h2,p{margin:0}
-h1{font-size:clamp(2.75rem,5vw,4.6rem);letter-spacing:-.058em;line-height:1.1}
+h1{flex-shrink:0;font-size:clamp(2.75rem,5.15vw,4.6rem);letter-spacing:-.058em;line-height:1.1}
 h1 em{font-family:Georgia,'Times New Roman',serif;font-weight:400;display:inline-block;position:relative}
 h1 em:before{position:absolute;content:"";background:var(--pink);inset:auto -3px 7% 0;height:.16em;transform:rotate(-2deg);z-index:-1}
-.intro p{font-size:1.1rem;max-width:30ch;line-height:1.5;padding-bottom:4px}
+.intro div{max-width:58ch}
+.intro p{font-size:1.1rem;line-height:1.48;text-wrap:pretty}
+.intro p+p{margin-top:.65em}
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px;justify-content:flex-start}
+.filters[hidden]{display:none}
+.filters a{display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid #868479;border-radius:50px;padding:9px 18px;min-height:44px;font-size:.9375rem;line-height:1.25;font-weight:600}
+.filters a:hover{text-decoration:none;background:var(--lilac);border-color:var(--ink)}
+.filters a[aria-current]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+.count{margin-left:auto;font-size:.9rem;font-variant-numeric:tabular-nums;color:#595850}
 small{font-size:.8rem;letter-spacing:1.5px;font-weight:bold;text-transform:uppercase}
 #projects{display:grid;grid-template-columns:1fr 1fr;gap:48px 24px;scroll-margin-top:20px}
 article{min-width:0}
 article>a{display:flex;flex-direction:column;height:100%}
 .thumb{background:#f4baa5;padding:7% 8% 0;border-radius:5px;aspect-ratio:1.86;overflow:hidden}
-article:nth-child(2) .thumb,article:nth-child(5) .thumb{background:var(--lilac)}
-article:nth-child(3) .thumb{background:#d9e4b3}
-article:nth-child(4) .thumb{background:var(--pink)}
-article:nth-child(6) .thumb{background:#b8dcce}
-article:nth-child(7) .thumb{background:var(--lime)}
-article:nth-child(8) .thumb{background:#f4baa5}
-article:nth-child(9) .thumb{background:#e1c8f3}
-article:nth-child(10) .thumb{background:#c0d8ce}
-@media(min-width:721px){
- #projects>article:last-child:nth-child(odd){grid-column:1/-1}
- #projects>article:last-child:nth-child(odd)>a{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
- #projects>article:last-child:nth-child(odd) .info{padding:0}
-}
 .thumb img,.flow{display:block;width:100%;border-radius:5px 5px 0 0;box-shadow:0 6px 25px #27272226;transition:transform .25s}
 article>a:hover .thumb>*{transform:translateY(-6px)}
 .info{padding:24px 0 0;display:flex;flex-direction:column;align-items:flex-start;flex:1}
@@ -62,24 +57,62 @@ article>a:hover strong{background:var(--ink);color:var(--paper)}
 .flow b{color:var(--lime)}
 footer{margin:60px auto 0;padding:35px 0;border-top:1px solid var(--line)}
 
-@media(max-width:960px){header,main,footer{width:calc(100% - 64px)}.intro{flex-direction:column;align-items:start;gap:18px;padding:38px 0 28px}.intro p{max-width:none}}
+@media(max-width:960px){header,main,footer{width:calc(100% - 64px)}.intro{flex-direction:column;align-items:start;gap:18px;padding:38px 0 28px}.intro div{max-width:68ch}.filters a{padding:8px 13px;font-size:.875rem}}
+@media(max-width:800px){.count{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(max-width:660px){.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:20px}.filters a{height:100%;padding:6px 4px;text-wrap:balance}}
 @media(max-width:720px){header,main,footer{width:calc(100% - 40px)}header{height:72px;gap:8px}.name{font-size:1.25rem}nav{gap:14px;font-size:.875rem}.talk{padding:7px 13px}h1{font-size:clamp(2.25rem,9.3vw,3rem)}.intro p{font-size:1rem}.intro{padding:28px 0 22px;gap:14px}#projects{grid-template-columns:1fr;gap:35px}.info{padding-top:16px}.info p{font-size:1rem}.thumb{aspect-ratio:1.62}.flow{font-size:clamp(.81rem,3.6vw,1.1rem)}footer{flex-wrap:wrap;gap:18px;margin:36px auto 0}}
 @media(max-width:380px){nav{gap:10px}.talk{padding:7px 10px}.name{font-size:1.125rem}}
 @media(prefers-reduced-motion:reduce){article>a:hover .thumb>*{transform:none}.thumb img,.flow{transition:none}}
 </style></head>
 <body><header><a class="name" href="https://whyhireangela.com/" aria-label="Angela Allan home">Angela Allan<span>.</span></a><nav aria-label="Main"><a href="https://whyhireangela.com/">Why hire Angela?</a><a class="talk" href="https://whyhireangela.com/#contact">Let’s talk</a></nav></header>
-<main><div class="intro"><h1>Interactive <em>portfolio.</em></h1><p>Go on. Click things. These projects run in your browser without a login or download.</p></div>
+<main>
+<div class="intro">
+<h1>Things <em>I've built.</em></h1>
+<div><p>Give me a marketing problem, a VERY inconvenient manual process or 850+ LinkedIn comments about dating apps and chances are I'll build something.</p>
+<p>Here's a collection of tools, automations and prototypes I've created. Go on. Click things.</p></div>
+</div>
+<nav class="filters" aria-label="Filter projects by category" hidden>
+<a href="#all-projects" aria-controls="projects">All projects</a>
+<a href="#marketing-growth" aria-controls="projects">Marketing &amp; growth</a>
+<a href="#ai-automation" aria-controls="projects">AI &amp; automation</a>
+<a href="#product-creative" aria-controls="projects">Product &amp; creative</a>
+<span class="count" role="status" aria-atomic="true"></span>
+</nav>
 <section id="projects" aria-label="Portfolio projects">
-<article><a href="https://whyhireangela.com/portfolio/morgan-vibe-code/"><div class="thumb"><img src="morgan-vibe-code/preview.jpg" alt="Morgan landing page"></div><div class="info"><small>Product messaging</small><h2>Morgan Vibe Code</h2><p>I built this simulated chat as a proof of concept for a campaign idea I had for the launch of Morgan by Go1.</p><strong>Ask Morgan</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/steady/"><div class="thumb"><img src="steady/preview.jpg" alt="Steady with fictional profiles"></div><div class="info"><small>Product design</small><h2>Steady</h2><p>What happens when your LinkedIn post goes viral and 850+ comments tell you what people REALLY want from a dating app? Meet my dating app prototype, Steady.</p><strong>Explore Steady</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/PLG-CTA-Audit/"><div class="thumb"><img src="PLG-CTA-Audit/preview.jpg" alt="Audit with proposed changes by page"></div><div class="info"><small>Website conversion</small><h2>Call-to-action audit</h2><p>I audited every page of a live website to see which CTA buttons appeared where, then used the data to recommend what to change and why. This demo uses fictional examples.</p><strong>Filter the audit</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/morning-edition/"><div class="thumb"><img src="morning-edition/preview.jpg" alt="Morning Edition magazine dated 23 April 2026"></div><div class="info"><small>Editorial automation</small><h2>Morning Edition</h2><p>Wake up every morning to a magazine filled with stories from the sources you love. Endless ideas for your next piece of content (or watercooler convo material!)</p><strong>Read the issue</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/content-metrics/"><div class="thumb"><img src="content-metrics/preview.jpg" alt="Reporting framework showing which metrics matter to marketing, sales and leadership"></div><div class="info"><small>Measurement strategy</small><h2>Content reporting framework</h2><p>How do you make sure content is part of the growth conversation? I mapped out what to track in GA4 and HubSpot, who owns each metric and how often to review it.</p><strong>Explore the framework</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/content-metrics/report/"><div class="thumb"><img src="content-metrics/report/preview.jpg" alt="Interactive monthly report comparing sessions, clicks, enquiries and new contacts"></div><div class="info"><small>Marketing analytics</small><h2>Interactive content report</h2><p>One monthly report, different audiences. I scheduled a Codex workflow to turn GA4 and HubSpot data into a dashboard, a Slack draft and a leadership brief. Try Content Metrics QA to see which figures I’d share.</p><strong>Try the report</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/job-finder/"><div class="thumb"><div class="flow"><span>Fictional listings <b>6</b></span><span>Duplicate removed <b>1</b></span><span>Declined, applied or on hold <b>3</b></span><span>Needs a location check <b>1</b></span><span>Ready to review <b>1</b></span></div>
+<article data-category="marketing-growth"><a href="https://whyhireangela.com/portfolio/content-metrics/report/"><div class="thumb" style="background:#b8dcce"><img src="content-metrics/report/preview.jpg" alt="Interactive monthly report comparing sessions, clicks, enquiries and new contacts"></div><div class="info"><small>Marketing analytics</small><h2>Interactive content report</h2><p>One monthly report, different audiences. I scheduled a Codex workflow to turn GA4 and HubSpot data into a dashboard, a Slack draft and a leadership brief. Try Content Metrics QA to see which figures I’d share.</p><strong>Try the report</strong></div></a></article>
+<article data-category="product-creative"><a href="https://whyhireangela.com/portfolio/morgan-vibe-code/"><div class="thumb" style="background:#f4baa5"><img src="morgan-vibe-code/preview.jpg" alt="Morgan landing page"></div><div class="info"><small>Product messaging</small><h2>Morgan Vibe Code</h2><p>I built this simulated chat as a proof of concept for a campaign idea I had for the launch of Morgan by Go1.</p><strong>Ask Morgan</strong></div></a></article>
+<article data-category="ai-automation"><a href="https://whyhireangela.com/portfolio/job-finder/"><div class="thumb" style="background:var(--lime)"><div class="flow"><span>Fictional listings <b>6</b></span><span>Duplicate removed <b>1</b></span><span>Declined, applied or on hold <b>3</b></span><span>Needs a location check <b>1</b></span><span>Ready to review <b>1</b></span></div>
 </div><div class="info"><small>Workflow automation</small><h2>Job Finder</h2><p>I used n8n workflows to check jobs against my criteria and add each role to a spreadsheet with a fit score for me to review. It shaved about five hours off my job hunt!</p><strong>Run Job Finder</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/daily-brief/"><div class="thumb"><img src="daily-brief/preview.jpg" alt="Fictional inbox and time available before a meeting"></div><div class="info"><small>Workplace automation</small><h2>Daily Executive Brief</h2><p>A launch needs approval, the signup link breaks and you’ve got 20 minutes before your next meeting. Change the morning and see what makes the cut.</p><strong>Plan the morning</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/meeting-actions/"><div class="thumb"><img src="meeting-actions/preview.jpg" alt="Meeting notes with timestamped evidence and action status"></div><div class="info"><small>Team operations</small><h2>Meeting Action Tracker</h2><p>Did someone actually agree to do that? Switch owners, check the transcript and see what Friday’s follow-up changes.</p><strong>Check the commitments</strong></div></a></article>
-<article><a href="https://whyhireangela.com/portfolio/landing-page-optimisation/"><div class="thumb"><img src="landing-page-optimisation/preview.jpg" alt="A weekly landing page comparison and recommended test"></div><div class="info"><small>Growth marketing</small><h2>Landing Page Optimisation Engine</h2><p>Visits are up. Clicks are down. Before rewriting the page, I’d check where people drop off. Change the figures and see which test I’d run next.</p><strong>Compare performance</strong></div></a></article>
+<article data-category="marketing-growth"><a href="https://whyhireangela.com/portfolio/landing-page-optimisation/"><div class="thumb" style="background:var(--lilac)"><img src="landing-page-optimisation/preview.jpg" alt="A weekly landing page comparison and recommended test"></div><div class="info"><small>Growth marketing</small><h2>Landing Page Optimisation Engine</h2><p>Visits are up. Clicks are down. Before rewriting the page, I’d check where people drop off. Change the figures and see which test I’d run next.</p><strong>Compare performance</strong></div></a></article>
+<article data-category="marketing-growth"><a href="https://whyhireangela.com/portfolio/PLG-CTA-Audit/"><div class="thumb" style="background:#d9e4b3"><img src="PLG-CTA-Audit/preview.jpg" alt="Audit with proposed changes by page"></div><div class="info"><small>Website conversion</small><h2>Call-to-action audit</h2><p>I audited every page of a live website to see which CTA buttons appeared where, then used the data to recommend what to change and why. This demo uses fictional examples.</p><strong>Filter the audit</strong></div></a></article>
+<article data-category="product-creative"><a href="https://whyhireangela.com/portfolio/steady/"><div class="thumb" style="background:var(--pink)"><img src="steady/preview.jpg" alt="Steady with fictional profiles"></div><div class="info"><small>Product design</small><h2>Steady</h2><p>What happens when your LinkedIn post goes viral and 850+ comments tell you what people REALLY want from a dating app? Meet my dating app prototype, Steady.</p><strong>Explore Steady</strong></div></a></article>
+<article data-category="marketing-growth"><a href="https://whyhireangela.com/portfolio/content-metrics/"><div class="thumb" style="background:var(--lilac)"><img src="content-metrics/preview.jpg" alt="Reporting framework showing which metrics matter to marketing, sales and leadership"></div><div class="info"><small>Measurement strategy</small><h2>Content reporting framework</h2><p>How do you make sure content is part of the growth conversation? I mapped out what to track in GA4 and HubSpot, who owns each metric and how often to review it.</p><strong>Explore the framework</strong></div></a></article>
+<article data-category="ai-automation"><a href="https://whyhireangela.com/portfolio/morning-edition/"><div class="thumb" style="background:#f4baa5"><img src="morning-edition/preview.jpg" alt="Morning Edition magazine dated 23 April 2026"></div><div class="info"><small>Editorial automation</small><h2>Morning Edition</h2><p>Wake up every morning to a magazine filled with stories from the sources you love. Endless ideas for your next piece of content (or watercooler convo material!)</p><strong>Read the issue</strong></div></a></article>
+<article data-category="ai-automation"><a href="https://whyhireangela.com/portfolio/daily-brief/"><div class="thumb" style="background:#e1c8f3"><img src="daily-brief/preview.jpg" alt="Fictional inbox and time available before a meeting"></div><div class="info"><small>Workplace automation</small><h2>Daily Executive Brief</h2><p>A launch needs approval, the signup link breaks and you’ve got 20 minutes before your next meeting. Change the morning and see what makes the cut.</p><strong>Plan the morning</strong></div></a></article>
+<article data-category="ai-automation"><a href="https://whyhireangela.com/portfolio/meeting-actions/"><div class="thumb" style="background:#c0d8ce"><img src="meeting-actions/preview.jpg" alt="Meeting notes with timestamped evidence and action status"></div><div class="info"><small>Team operations</small><h2>Meeting Action Tracker</h2><p>Did someone actually agree to do that? Switch owners, check the transcript and see what Friday’s follow-up changes.</p><strong>Check the commitments</strong></div></a></article>
 </section></main>
-<footer><a href="https://whyhireangela.com/">Back to Why Hire Angela</a><a href="https://github.com/heyitsangela">View the code on GitHub</a><a class="talk" href="https://whyhireangela.com/#contact">Let’s talk</a></footer></body></html>
+<footer><a href="https://whyhireangela.com/">Back to Why Hire Angela</a><a href="https://github.com/heyitsangela">View the code on GitHub</a><a class="talk" href="https://whyhireangela.com/#contact">Let’s talk</a></footer>
+<script>
+const filters = document.querySelector('.filters');
+const links = [...filters.querySelectorAll('a')];
+const projects = document.querySelectorAll('#projects article');
+
+function showCategory() {
+  const active = links.find(link => link.hash === location.hash) || links[0];
+  const category = active.hash.slice(1);
+  for (const link of links) {
+    if (link === active) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  }
+  let count = 0;
+  for (const project of projects) {
+    project.hidden = category !== 'all-projects' && project.dataset.category !== category;
+    if (!project.hidden) count++;
+  }
+  filters.querySelector('.count').textContent = count + (count === 1 ? ' project' : ' projects');
+}
+showCategory();
+filters.hidden = false;
+window.addEventListener('hashchange', showCategory);
+</script>
+</body></html>
