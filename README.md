@@ -4,9 +4,9 @@ I’m a B2B marketer who generally likes to get crazy with the Cheez Whiz (iykyk
 
 [Why hire Angela?](https://whyhireangela.com/) · [LinkedIn](https://www.linkedin.com/in/angelaallan/)
 
-**[Interactive portfolio · Try all seven projects](https://whyhireangela.com/portfolio/)** · No sign-in or download needed.
+**[Explore my interactive portfolio](https://whyhireangela.com/portfolio/)** · No sign-in or download needed.
 
-## Two questions I built prototypes to answer
+## Questions I built prototypes to answer
 
 **What should happen when someone you blocked creates a new profile?** My #Bumblegate post on LinkedIn reached 570,000 impressions and drew more than 850 comments. I used a subset of that discussion to design [Steady](https://github.com/heyitsangela/heyitsangela/tree/main/steady), a dating app prototype. You can try both sides of a conversation and test what happens when a moderator links two accounts. **[Try Steady](https://whyhireangela.com/portfolio/steady/)**
 
