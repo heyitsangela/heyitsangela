@@ -14,6 +14,14 @@ Select **June 2026** and compare **Sessions** with **New contacts**. The planner
 
 Switch to **May 2026** to see how the recommendation changes. Each month has three suggested actions and a tracking gap to investigate.
 
+## From a scheduled task to a team update
+
+I set up a monthly Codex workflow to review the previous full month, check source totals and prepare different versions of the findings for marketing and leadership. A separate check helped flag overdue reports.
+
+In the demo, select **GA4**, **HubSpot** or **Combined**. Switch between the dashboard, Slack draft, leadership brief, marketing update and sample run log. See which conclusions each source supports and what still needs to be checked.
+
+The public version uses local JavaScript and invented data to illustrate those outputs. It has no scheduler, private prompts, connected accounts or message delivery.
+
 ## What I measure
 
 - **Google Analytics 4** tracks landing-page sessions and the share of sessions with a click on the main call to action.

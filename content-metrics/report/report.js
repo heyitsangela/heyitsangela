@@ -45,24 +45,112 @@ function drawChart(m) {
   ).join('');
   Array.from(byId('metrics').children).forEach((b,i) => b.setAttribute('aria-pressed',String(i === metric)));
 }
+let view = 'dashboard';
+const channels = {
+  all: {label:'Combined', indices:[0,1,2,3], columns:[0,1,2,3,4,5]},
+  ga: {label:'GA4', indices:[0,1], columns:[0,1,2,3]},
+  crm: {label:'HubSpot', indices:[2,3], columns:[0,4,5]}
+};
+function monthCopy(m,source) {
+  const row = k => number(total(m,k));
+  const change = k => {
+    const d = total(m,k)-total(m-1,k);
+    return d ? number(Math.abs(d))+(d>0?' more':' fewer') : 'the same number of';
+  };
+  const top = k => records[m].reduce((best,r,i)=>r[k]>records[m][best][k]?i:best,0);
+  const ga = {
+    headline: `The ${pages[top(0)].toLowerCase()} led on visits. The most clicks came from the ${pages[top(1)].toLowerCase()}.`,
+    facts: `GA4 recorded ${row(0)} sessions, ${change(0)} than in ${months[m-1]}. Visitors clicked the main CTA in ${row(1)} sessions (${(100*total(m,1)/total(m,0)).toFixed(1)}%).`,
+    gap: 'A click tells us someone took the next step. It doesn’t confirm an enquiry or a sale.',
+    actions: [
+      'Test a new CTA placement on the '+pages[top(0)].toLowerCase()+'.',
+      'Compare mobile and desktop click rates on the walkthrough.',
+      'Check that each page records its main CTA only once per session.'
+    ]
+  };
+  const crm = {
+    headline: `The ${pages[top(3)].toLowerCase()} brought in the most new contacts (${records[m][top(3)][3]}).`,
+    facts: `HubSpot recorded ${row(2)} enquiries and ${row(3)} new contacts, ${change(3)} new contacts than in ${months[m-1]}.`,
+    gap: 'We can count new contacts. Without a reliable link to deals, the revenue these pages influenced is unknown.',
+    actions: [
+      'Ask sales to review the fit of new contacts from the '+pages[top(3)].toLowerCase()+'.',
+      'Check for repeat submissions before comparing enquiries with new contacts.',
+      'Link contacts to deals before estimating pipeline impact.'
+    ]
+  };
+  if(source==='ga') return ga;
+  if(source==='crm') return crm;
+  return {...analysis[m],headline:analysis[m].summary,facts:ga.facts+' '+crm.facts,gap:crm.gap};
+}
+function updateOutput(m,source,copy) {
+  const shown = view!=='dashboard';
+  byId('reportView').hidden=shown;
+  byId('output').hidden=!shown;
+  document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+  if(!shown) return;
+  const period=months[m]+' 2026';
+  const check = (part,whole) => records[m].every(r=>r[part]<=r[whole]);
+  const lines = [
+    source!=='crm' && (check(1,0) ? 'GA4 event check · Sessions with a CTA click do not exceed total sessions on any page.' : 'Check GA4 session counts before sharing.'),
+    source!=='ga' && (check(3,2) ? 'HubSpot check · New contacts do not exceed enquiry counts on any page. Repeat submissions are counted separately.' : 'Check new contact counts before sharing.')
+  ].filter(Boolean);
+  const outputs={
+    slack:['Slack draft',[
+      'Hey team! '+copy.headline,
+      'My pick for next month · '+copy.actions[0],
+      'One caveat · '+copy.gap
+    ]],
+    leadership:['Leadership brief',[
+      copy.facts, 'Decision to consider · '+copy.actions[0], 'Confidence · '+copy.gap
+    ]],
+    marketing:['Marketing update',[
+      copy.headline, copy.facts, 'Next month’s priorities', ...copy.actions.map((a,i)=>(i+1)+'. '+a)
+    ]],
+    log:['Sample run log',[
+      'Scheduled for '+['','1 May','1 June','1 July'][m]+' 2026 · First working day after the reporting month.',
+      'Period · '+period+' compared with '+months[m-1]+' 2026. Four landing pages in each month.',
+      ...lines,
+      'Review required · '+copy.gap,
+      'Drafts prepared for review. External validation and delivery are disabled in this demo.'
+    ]]
+  };
+  byId('stamp').textContent=period+' · '+channels[source].label+' · Sample output';
+  byId('subject').textContent=outputs[view][0];
+  byId('message').textContent=outputs[view][1].join('\n\n');
+}
 function render() {
   const m = Number(byId('month').value);
-  byId('summary').textContent = analysis[m].summary;
+  const source=byId('channel').value;
+  const {indices,columns}=channels[source];
+  const copy=monthCopy(m,source);
+  if(!indices.includes(metric))metric=indices[0];
+  updateOutput(m,source,copy);
+  byId('metrics').classList.toggle('filtered',source!=='all');
+  byId('summary').textContent=copy.headline;
+  byId('caveat').innerHTML='<b>Tracking gap</b><br>'+copy.gap;
   byId('compare').textContent = `${months[m]} vs ${months[m-1]} 2026 · Choose a metric to rank the pages.`;
-  byId('actions').innerHTML = analysis[m].actions.map(item => '<li>'+item+'</li>').join('');
+  byId('actions').innerHTML = copy.actions.map(item => '<li>'+item+'</li>').join('');
   byId('metrics').replaceChildren(...metrics.map(([name],i) => {
     const b = document.createElement('button');
     const now = total(m,i), prev = total(m-1,i);
     const delta = Math.abs((now-prev)/prev*100).toFixed(1);
     const change = now === prev ? 'No change' : (now>prev ? 'Up ' : 'Down ') + delta + '%';
     b.innerHTML = `<span>${name}</span><strong>${number(now)}</strong><small>${change} from ${number(prev)}</small>`;
+    b.hidden=!indices.includes(i);
     b.onclick = () => { metric = i; drawChart(m); };
     return b;
   }));
   byId('pages').innerHTML = records[m].map(([visits,clicks,enquiries,contacts], i) =>
     `<tr><th scope="row">${pages[i]}</th><td>${number(visits)}</td><td>${number(clicks)}</td><td>${(clicks*100/visits).toFixed(1)}%</td><td>${enquiries}</td><td>${contacts}</td></tr>`
   ).join('');
+  document.querySelectorAll('.table-wrap tr').forEach(tr=>Array.from(tr.cells).forEach((cell,i)=>cell.hidden=!columns.includes(i)));
   drawChart(m);
 }
+byId('views').addEventListener('click',event=>{
+  if(!event.target.dataset.view)return;
+  view=event.target.dataset.view;
+  render();
+});
+byId('channel').addEventListener('change',render);
 byId('month').addEventListener('change',render);
 render();
